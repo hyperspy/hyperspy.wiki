@@ -1,1 +1,1 @@
-Welcome to the hyperspy wiki!
+[[Guidelines for developers]]
