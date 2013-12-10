@@ -1,2 +1,2 @@
-[[Guidelines for developers]]
-[[HyperSpy Enhancement Proposals]]
+* [[Guidelines for developers]]
+* [[HyperSpy Enhancement Proposals (HSPEPs)]]
