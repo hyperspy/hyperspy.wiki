@@ -4,7 +4,7 @@
 | Author         | Pierre                                                |
 | Created        | 18th December, 2013                                   |
 | Updated        |                                                       |
-| Discussion     |                                                       |
+| Discussion     |  #Issue 130                                           |
 | Implementation |                                                       |
 
 # Background
