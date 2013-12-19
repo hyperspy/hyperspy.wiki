@@ -18,8 +18,12 @@ The issue first appears defining the new apply_function when dealing with high d
 
 Default navigator option. Mainly depend on signal and navigation dimension. Influence by axes name?
 
+Image
+
 1. a stack of images (z|x,y): signal='image', navigator='spectrum'
 2. a 3D images (|x,y,z) : signal='image', navigator=None (sliders)
+
+Spectrum
 
 1. a spectral linescan (x|E) : signal='spectrum', navigator='spectrum'
 2. a spectral mapping (x,y|E) : signal='spectrum', navigator='image'
