@@ -54,11 +54,12 @@ The version variable in hyperspy Release.py should be:
 * The release version followed by rc1, rc2 etc for for pre-releases that contain the full set of features planned for the final version e.g. 0.7rc1.
 
 To make a release:
+* Update the CHANGES file in the project's root folder
 * Create a new branch for the release git checkout -b 0.7b1
 * Replace "+dev" with the release version in hyperspy/Release.py
-* Update the CHANGES file in the project's root folder
 * Add the version tag to the repository  e.g. git tag v0.7b1
 * Commit with the RELEASE keyword
+* Merge the new branch into the master branch
 * Append "+dev" to the release version in hyperspy/Release.py
 * Commit
 
