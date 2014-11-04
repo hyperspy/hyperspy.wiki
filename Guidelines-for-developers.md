@@ -1,12 +1,16 @@
+# Github
+
+Follow this [Github tutorial](https://github.com/hyperspy/hyperspy-demos/blob/master/Github_tutorial_IMC_2014.pdf) on how to use github to contribute to hyperspy.
+
 # General style rules
 
-The Style Guide for Python Code ([[http://www.python.org/dev/peps/pep-0008/|PEP 8]]) should always apply.
+The Style Guide for Python Code ([PEP 8](http://www.python.org/dev/peps/pep-0008/)) should always apply.
 
-You can check your code with the [[http://pypi.python.org/pypi/pep8|Python style guide checker]].
+You can check your code with the [Python style guide checker](http://pypi.python.org/pypi/pep8).
 
 # Docstrings
 
-Python Docstring Conventions ([[http://www.python.org/dev/peps/pep-0257/|PEP 257)]] should always apply.
+Python Docstring Conventions ([PEP 257](http://www.python.org/dev/peps/pep-0257/)) should always apply.
 
 Example:
 
