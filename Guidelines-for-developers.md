@@ -1,6 +1,6 @@
 # Github
 
-Follow this [Github tutorial](https://github.com/hyperspy/hyperspy-demos/blob/master/Github_tutorial_IMC_2014.pdf) on how to use github to contribute to hyperspy.
+Follow this [Github tutorial](https://github.com/hyperspy/hyperspy-demos/blob/master/Github_tutorial_IMC_2014.pdf) on how to use github to contribute to hyperspy.2
 
 # General style rules
 
