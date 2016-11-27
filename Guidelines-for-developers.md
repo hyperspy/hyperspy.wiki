@@ -12,7 +12,12 @@ When planning a change, you should fork of Hyperspy to your local repository, an
 * `RELEASE_next_minor` if you're planning to add a new feature or enhance an existing one.
 * `RELEASE_next_major` only if what you're working on requires changing the API
 
-The default branch is `RELEASE_next_minor`
+The default branch is `RELEASE_next_minor`.
+
+Normally, changes merged into `RELEASE_next_patch` must also be merged into `RELEASE_next_minor` and `RELEASE_next_major`.
+Likewise, changes merged into `RELEASE_next_minor` must also be merged `RELEASE_next_major`.
+This must be done manually.
+
 # General style rules
 
 The Style Guide for Python Code ([PEP 8](http://www.python.org/dev/peps/pep-0008/)) should always apply.
