@@ -1,7 +1,18 @@
 # Github
 
-Follow this [Github tutorial](https://github.com/hyperspy/hyperspy-demos/blob/master/Github_tutorial_IMC_2014.pdf) on how to use github to contribute to hyperspy.2
+~~Follow this [Github tutorial](https://github.com/hyperspy/hyperspy-demos/blob/master/Github_tutorial_IMC_2014.pdf) on how to use github to contribute to hyperspy.~~
 
+There are three main branches for developing Hyperspy on Github:
+* `RELEASE_next_patch`
+* `RELEASE_next_minor`
+* `RELEASE_next_major`
+
+When planning a change, you should fork of Hyperspy to your local repository, and create a new branch from one of the three above based on what your change is. Use:
+* `RELEASE_next_patch` if you are fixing a bug in the code or improving the docs.
+* `RELEASE_next_minor` if you're planning to add a new feature or enhance an existing one.
+* `RELEASE_next_major` only if what you're working on requires changing the API
+
+The default branch is `RELEASE_next_minor`
 # General style rules
 
 The Style Guide for Python Code ([PEP 8](http://www.python.org/dev/peps/pep-0008/)) should always apply.
@@ -44,32 +55,3 @@ KEYWORDS are:
 * MOVE: when modifying code or modules without changing what they to
 * MERGE: when merging branches
 * RELEASE: when releasing code
-
-# Making a release
-
-At the moment we have no stable code, therefore there are only two possible development states for the code:
-* alpha (the normal state in the repository)
-* beta (a development release the we have published in the website)
-
-The version variable in hyperspy Release.py should be:
-* The previous release version followed by "+dev" for alpha (in development) code e.g. 0.6+dev
-* The release version for an official release e.g. 0.2
-* The release version followed by b1, b2 etc for pre-releases that do not contain the full set of features planned for the final version e.g. 0.7b1
-* The release version followed by rc1, rc2 etc for for pre-releases that contain the full set of features planned for the final version e.g. 0.7rc1.
-
-To make a release:
-* Update the CHANGES file in the project's root folder
-* Create a new branch for the release git checkout -b 0.7b1
-* Replace "+dev" with the release version in hyperspy/Release.py
-* Add the version tag to the repository  e.g. git tag v0.7b1
-* Commit with the RELEASE keyword
-* Merge the new branch into the master branch
-* Append "+dev" to the release version in hyperspy/Release.py
-* Commit
-
-
-
-
-
-
-
